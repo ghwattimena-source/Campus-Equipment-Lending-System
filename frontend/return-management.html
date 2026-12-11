@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Return Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="dashboard-header">
+        <h1>Campus Equipment</h1>
+
+        <nav>
+            <a href="dashboard.html" class="nav-link">Dashboard</a>
+            <button id="logoutButton">Logout</button>
+        </nav>
+    </header>
+
+    <main class="inventory-container">
+        <h2>Return Management</h2>
+        <p>Manage and verify equipment returns from students.</p>
+
+        <p id="returnMessage"></p>
+
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>No</th>
+                        <th>Student</th>
+                        <th>Equipment</th>
+                        <th>Borrow Date</th>
+                        <th>Return Date</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody id="returnTable">
+                    <tr>
+                        <td colspan="7">Loading return data...</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+    <script src="return-management.js"></script>
+</body>
+</html>

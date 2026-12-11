@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Equipment Inventory</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="dashboard-container">
+
+        <header class="dashboard-header">
+            <h1>Campus Equipment</h1>
+
+            <div>
+                <a href="dashboard.html" class="nav-link">Dashboard</a>
+                <button id="logoutButton">Logout</button>
+            </div>
+        </header>
+
+        <main class="dashboard-content">
+
+            <h2>Equipment Inventory</h2>
+            <p>View and search available campus equipment.</p>
+
+
+            <div class="inventory-toolbar">
+
+                <input type="text" id="searchInput" placeholder="Search equipment...">
+
+                <button id="addEquipmentButton" class="primary-button">
+                    + Add Equipment
+                </button>
+
+            </div>
+
+            <!-- Add Equipment Form -->
+            <div id="equipmentFormContainer" class="form-container" style="display: none;">
+
+                <h3>Add New Equipment</h3>
+
+                <form id="equipmentForm">
+
+                    <div class="form-group">
+                        <label for="equipmentName">Equipment Name</label>
+                        <input type="text" id="equipmentName" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="equipmentCategory">Category</label>
+                        <input type="text" id="equipmentCategory" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="equipmentQuantity">Quantity</label>
+                        <input type="number" id="equipmentQuantity" min="0" required>
+                    </div>
+
+                    <button type="submit" class="primary-button">
+                        Save Equipment
+                    </button>
+
+                    <button type="button" id="cancelFormButton" class="secondary-button">
+                        Cancel
+                    </button>
+
+                </form>
+
+                <p id="formMessage"></p>
+
+            </div>
+
+
+            <!-- Edit Equipment Form -->
+            <div id="editFormContainer" class="form-container" style="display: none;">
+
+                <h3>Edit Equipment</h3>
+
+                <form id="editEquipmentForm">
+
+                    <input type="hidden" id="editEquipmentId">
+
+                    <div class="form-group">
+                        <label for="editEquipmentName">Equipment Name</label>
+                        <input type="text" id="editEquipmentName" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="editEquipmentCategory">Category</label>
+                        <input type="text" id="editEquipmentCategory" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="editEquipmentQuantity">Quantity</label>
+                        <input type="number" id="editEquipmentQuantity" min="0" required>
+                    </div>
+
+                    <button type="submit" class="primary-button">
+                        Update Equipment
+                    </button>
+
+                    <button type="button" id="cancelEditButton" class="secondary-button">
+                        Cancel
+                    </button>
+
+                </form>
+
+                <p id="editFormMessage"></p>
+
+            </div>
+
+            <div class="table-container">
+                <table class="inventory-table">
+                    <thead>
+                        <tr>
+                            <th>No.</th>
+                            <th>Equipment Name</th>
+                            <th>Category</th>
+                            <th>Total Quantity</th>
+                            <th>Available</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="equipmentTable">
+                        <tr>
+                            <td colspan="6">Loading equipment...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <p id="inventoryMessage"></p>
+
+        </main>
+
+    </div>
+
+    <script src="inventory.js"></script>
+</body>
+
+</html>

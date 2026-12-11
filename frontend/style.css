@@ -1,0 +1,453 @@
+/* =====================================
+   GLOBAL STYLING
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', Arial, sans-serif;
+    background-color: #F8FAFC;
+    color: #0F172A;
+    min-height: 100vh;
+}
+
+/* =====================================
+   LOGIN LAYOUT
+===================================== */
+
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.login-card {
+    width: 100%;
+    max-width: 420px;
+    background-color: #FFFFFF;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(15, 23, 42, 0.08);
+}
+
+/* =====================================
+   HEADER
+===================================== */
+
+.login-header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.login-header h1 {
+    color: #1E3A8A;
+    font-size: 25px;
+    font-weight: 700;
+}
+
+.login-header p {
+    color: #64748B;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+/* =====================================
+   LOGIN TEXT
+===================================== */
+
+.login-card h2 {
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: #64748B;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+/* =====================================
+   FORM
+===================================== */
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #CBD5E1;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+}
+
+.form-group input:focus {
+    border-color: #3B82F6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.12);
+}
+
+/* =====================================
+   BUTTON
+===================================== */
+
+.login-button {
+    width: 100%;
+    padding: 13px;
+    background-color: #1E3A8A;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.login-button:hover {
+    background-color: #3B82F6;
+}
+
+/* =====================================
+   MESSAGE
+===================================== */
+
+#message {
+    margin-top: 15px;
+    font-size: 13px;
+    text-align: center;
+}
+
+/* =====================================
+   REGISTER LINK
+===================================== */
+
+.register-link {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 13px;
+    color: #64748B;
+}
+
+.register-link a {
+    color: #1E3A8A;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.register-link a:hover {
+    color: #3B82F6;
+}
+
+/* =====================================
+   DASHBOARD LAYOUT
+===================================== */
+
+.dashboard-container {
+    min-height: 100vh;
+    background-color: #F8FAFC;
+}
+
+/* =====================================
+   DASHBOARD HEADER
+===================================== */
+
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #FFFFFF;
+    padding: 20px 40px;
+    border-bottom: 1px solid #E2E8F0;
+}
+
+.dashboard-header h1 {
+    color: #1E3A8A;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.dashboard-header button {
+    background-color: #1E3A8A;
+    color: #FFFFFF;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.dashboard-header button:hover {
+    background-color: #3B82F6;
+}
+
+/* =====================================
+   DASHBOARD CONTENT
+===================================== */
+
+.dashboard-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px;
+}
+
+.dashboard-content h2 {
+    font-size: 26px;
+    margin-bottom: 10px;
+    color: #0F172A;
+}
+
+.dashboard-content p {
+    color: #64748B;
+    margin-bottom: 12px;
+    font-size: 15px;
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 600px) {
+    .dashboard-header {
+        padding: 18px 20px;
+    }
+
+    .dashboard-header h1 {
+        font-size: 17px;
+    }
+
+    .dashboard-content {
+        padding: 25px 20px;
+    }
+}
+
+/* =====================================
+   DASHBOARD SUMMARY CARDS
+===================================== */
+
+.summary-cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.summary-card {
+    background-color: #FFFFFF;
+    padding: 24px;
+    border-radius: 12px;
+    border: 1px solid #E2E8F0;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+}
+
+.summary-card h3 {
+    color: #64748B;
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.summary-card p {
+    color: #1E3A8A;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+/* Responsive Cards */
+
+@media (max-width: 900px) {
+    .summary-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .summary-cards {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* =====================================
+   INVENTORY PAGE
+===================================== */
+
+.nav-link {
+    display: inline-block;
+    margin-right: 15px;
+    color: #1E3A8A;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.nav-link:hover {
+    color: #3B82F6;
+}
+
+.inventory-toolbar {
+    margin: 25px 0 20px;
+}
+
+.inventory-toolbar input {
+    width: 100%;
+    max-width: 400px;
+    padding: 12px 14px;
+    border: 1px solid #CBD5E1;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+}
+
+.inventory-toolbar input:focus {
+    border-color: #3B82F6;
+}
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+    background-color: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 10px;
+}
+
+.inventory-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 650px;
+}
+
+.inventory-table th,
+.inventory-table td {
+    padding: 16px;
+    text-align: left;
+    border-bottom: 1px solid #E2E8F0;
+    font-size: 14px;
+}
+
+.inventory-table th {
+    background-color: #F1F5F9;
+    color: #1E3A8A;
+    font-weight: 600;
+}
+
+.inventory-table td {
+    color: #334155;
+}
+
+.inventory-table tr:last-child td {
+    border-bottom: none;
+}
+
+#inventoryMessage {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+/* =====================================
+   ADD EQUIPMENT FORM
+===================================== */
+
+.inventory-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.primary-button {
+    padding: 12px 18px;
+    background-color: #1E3A8A;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.primary-button:hover {
+    background-color: #3B82F6;
+}
+
+.secondary-button {
+    padding: 12px 18px;
+    background-color: #E2E8F0;
+    color: #0F172A;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.form-container {
+    max-width: 500px;
+    background-color: #FFFFFF;
+    padding: 25px;
+    margin-bottom: 25px;
+    border: 1px solid #E2E8F0;
+    border-radius: 10px;
+}
+
+.form-container h3 {
+    margin-bottom: 20px;
+    color: #1E3A8A;
+}
+
+.form-container .form-group input {
+    width: 100%;
+}
+
+/* =====================================
+   EDIT EQUIPMENT
+===================================== */
+
+.edit-button {
+    padding: 8px 14px;
+    background-color: #3B82F6;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.edit-button:hover {
+    background-color: #1E3A8A;
+}
+
+/* =====================================
+   DELETE EQUIPMENT
+===================================== */
+
+.delete-button {
+    padding: 8px 14px;
+    margin-left: 6px;
+    background-color: #DC2626;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.delete-button:hover {
+    background-color: #B91C1C;
+}

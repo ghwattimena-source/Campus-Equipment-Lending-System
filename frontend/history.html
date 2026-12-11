@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Borrowing History</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="dashboard-header">
+        <h1>Campus Equipment</h1>
+
+        <nav>
+            <a href="dashboard.html" class="nav-link">Dashboard</a>
+            <button id="logoutButton">Logout</button>
+        </nav>
+    </header>
+
+    <main class="inventory-container">
+        <h2>Borrowing History</h2>
+        <p>View your equipment borrowing requests and their status.</p>
+
+        <p id="historyMessage"></p>
+
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>No</th>
+                        <th>Equipment</th>
+                        <th>Borrow Date</th>
+                        <th>Return Date</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody id="historyTable">
+                    <tr>
+                        <td colspan="5">Loading borrowing history...</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+    <script src="history.js"></script>
+</body>
+
+</html>

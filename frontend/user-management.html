@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="dashboard-header">
+        <h1>Campus Equipment</h1>
+
+        <nav>
+            <a href="dashboard.html" class="nav-link">Dashboard</a>
+            <button id="logoutButton">Logout</button>
+        </nav>
+    </header>
+
+    <main class="inventory-container">
+        <div class="inventory-toolbar">
+            <div>
+                <h2>User Management</h2>
+                <p>Manage registered users in the system.</p>
+            </div>
+
+            <button id="addUserButton" class="primary-button">
+                Add User
+            </button>
+        </div>
+
+        <div id="userFormContainer" style="display: none;">
+            <h3>Add New User</h3>
+
+            <form id="userForm" class="equipment-form">
+
+                <label for="userName">Full Name</label>
+                <input type="text" id="userName" required>
+
+                <label for="userEmail">Email</label>
+                <input type="email" id="userEmail" required>
+
+                <label for="userPassword">Password</label>
+                <input type="password" id="userPassword" required>
+
+                <label for="userRole">Role</label>
+                <select id="userRole" required>
+                    <option value="mahasiswa">Mahasiswa</option>
+                    <option value="admin">Admin</option>
+                </select>
+
+                <p id="userFormMessage"></p>
+
+                <button type="submit" class="primary-button">
+                    Save User
+                </button>
+
+                <button type="button" id="cancelUserForm">
+                    Cancel
+                </button>
+
+            </form>
+        </div>
+
+        <div id="editUserFormContainer" style="display: none;">
+            <h3>Edit User</h3>
+
+            <form id="editUserForm" class="equipment-form">
+
+                <input type="hidden" id="editUserId">
+
+                <label for="editUserName">Full Name</label>
+                <input type="text" id="editUserName" required>
+
+                <label for="editUserEmail">Email</label>
+                <input type="email" id="editUserEmail" required>
+
+                <label for="editUserPassword">New Password (optional)</label>
+                <input type="password" id="editUserPassword">
+
+                <label for="editUserRole">Role</label>
+                <select id="editUserRole" required>
+                    <option value="mahasiswa">Mahasiswa</option>
+                    <option value="admin">Admin</option>
+                </select>
+
+                <p id="editUserFormMessage"></p>
+
+                <button type="submit" class="primary-button">
+                    Update User
+                </button>
+
+                <button type="button" id="cancelEditUserForm">
+                    Cancel
+                </button>
+
+            </form>
+        </div>
+
+        <p id="userMessage"></p>
+
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>No</th>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Role</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody id="userTable">
+                    <tr>
+                        <td colspan="5">Loading users...</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+    <script src="user-management.js"></script>
+</body>
+</html>

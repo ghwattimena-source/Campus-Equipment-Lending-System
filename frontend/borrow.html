@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Borrow Equipment</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="dashboard-header">
+        <h1>Campus Equipment</h1>
+
+        <nav>
+            <a href="dashboard.html" class="nav-link">Dashboard</a>
+            <button id="logoutButton">Logout</button>
+        </nav>
+    </header>
+
+    <main class="inventory-container">
+        <h2>Borrow Equipment</h2>
+        <p>Select equipment and submit your borrowing request.</p>
+
+        <form id="borrowForm" class="equipment-form">
+
+            <label for="equipmentSelect">Select Equipment</label>
+            <select id="equipmentSelect" required>
+                <option value="">Loading equipment...</option>
+            </select>
+
+            <label for="borrowDate">Borrow Date</label>
+            <input type="date" id="borrowDate" required>
+
+            <label for="returnDate">Return Date</label>
+            <input type="date" id="returnDate" required>
+
+            <p id="borrowMessage"></p>
+
+            <button type="submit" class="primary-button">
+                Submit Borrowing Request
+            </button>
+
+        </form>
+    </main>
+
+    <script src="borrow.js"></script>
+</body>
+
+</html>
