@@ -451,3 +451,87 @@ body {
 .delete-button:hover {
     background-color: #B91C1C;
 }
+
+/* =====================================
+   TEAM PROFILES PAGE
+===================================== */
+
+.team-header {
+    margin-bottom: 28px;
+}
+
+.profile-cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.profile-card {
+    background-color: #FFFFFF;
+    padding: 26px;
+    border-radius: 12px;
+    border: 1px solid #E2E8F0;
+    box-shadow: 0 2px 10px rgba(15, 23, 42, 0.05);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.profile-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(30, 58, 138, 0.08);
+}
+
+.profile-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 18px;
+}
+
+.profile-avatar {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background-color: #1E3A8A;
+    color: #FFFFFF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.profile-badge {
+    background-color: #EFF6FF;
+    color: #1E3A8A;
+    border: 1px solid #BFDBFE;
+    padding: 5px 12px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.profile-card h3 {
+    color: #0F172A;
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.profile-card .profile-nim {
+    color: #1E3A8A;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.profile-card .profile-meta {
+    color: #64748B;
+    font-size: 13px;
+    margin-bottom: 0;
+}
+
+@media (max-width: 700px) {
+    .profile-cards {
+        grid-template-columns: 1fr;
+    }
+}

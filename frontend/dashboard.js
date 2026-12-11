@@ -28,26 +28,17 @@ if (!userData) {
     if (user.role !== "mahasiswa") {
         borrowLink.style.display = "none";
     }
-    const borrowingManagementLink = document.getElementById(
-        "borrowingManagementLink"
-    );
+    const adminOnlyLinks = [
+        "borrowingManagementLink",
+        "returnManagementLink",
+        "userManagementLink",
+        "teamProfilesLink"
+    ];
 
     if (user.role !== "admin") {
-        borrowingManagementLink.style.display = "none";
-    }
-    const returnManagementLink = document.getElementById(
-        "returnManagementLink"
-    );
-
-    if (user.role !== "admin") {
-        returnManagementLink.style.display = "none";
-    }
-    const userManagementLink = document.getElementById(
-        "userManagementLink"
-    );
-
-    if (user.role !== "admin") {
-        userManagementLink.style.display = "none";
+        adminOnlyLinks.forEach(linkId => {
+            document.getElementById(linkId).style.display = "none";
+        });
     }
 
     loadDashboardData(user);
