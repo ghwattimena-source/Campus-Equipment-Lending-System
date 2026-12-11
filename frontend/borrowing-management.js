@@ -21,9 +21,9 @@ async function loadBorrowingRequests() {
     try {
         const [borrowingResponse, userResponse, equipmentResponse] =
             await Promise.all([
-                fetch("http://127.0.0.1:5000/api/borrowings"),
-                fetch("http://127.0.0.1:5000/api/users"),
-                fetch("http://127.0.0.1:5000/api/equipment")
+                fetch(`${API_BASE_URL}/api/borrowings`),
+                fetch(`${API_BASE_URL}/api/users`),
+                fetch(`${API_BASE_URL}/api/equipment`)
             ]);
 
         if (
@@ -152,7 +152,7 @@ async function updateBorrowingStatus(borrowingId, newStatus) {
 
     try {
         const response = await fetch(
-            `http://127.0.0.1:5000/api/borrowings/${borrowingId}/status`,
+            `${API_BASE_URL}/api/borrowings/${borrowingId}/status`,
             {
                 method: "PUT",
                 headers: {

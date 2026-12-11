@@ -20,7 +20,7 @@ const userMessage = document.getElementById("userMessage");
 async function loadUsers() {
     try {
         const response = await fetch(
-            "http://127.0.0.1:5000/api/users"
+            `${API_BASE_URL}/api/users`
         );
 
         if (!response.ok) {
@@ -146,7 +146,7 @@ userForm.addEventListener("submit", async function (event) {
 
     try {
         const response = await fetch(
-            "http://127.0.0.1:5000/api/users",
+            `${API_BASE_URL}/api/users`,
             {
                 method: "POST",
                 headers: {
@@ -229,7 +229,7 @@ editUserForm.addEventListener("submit", async function (event) {
 
     try {
         const response = await fetch(
-            `http://127.0.0.1:5000/api/users/${userId}`,
+            `${API_BASE_URL}/api/users/${userId}`,
             {
                 method: "PUT",
                 headers: {
@@ -273,7 +273,7 @@ async function deleteUser(userId, userName) {
 
     try {
         const response = await fetch(
-            `http://127.0.0.1:5000/api/users/${userId}`,
+            `${API_BASE_URL}/api/users/${userId}`,
             {
                 method: "DELETE",
                 headers: {

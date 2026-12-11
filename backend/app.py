@@ -17,7 +17,10 @@ from flask_cors import CORS
 from flask import send_from_directory
 import os
 from datetime import date
-from data import equipment, users, borrowings
+try:
+    from data import equipment, users, borrowings
+except ImportError:
+    from backend.data import equipment, users, borrowings
 
 app = Flask(__name__)
 CORS(app)
@@ -27,21 +30,19 @@ CORS(app)
 # =====================================
 
 
+FRONTEND_FOLDER = os.path.join(
+    os.path.dirname(os.path.abspath(__file__)), "..", "frontend"
+)
+
+
 @app.route("/", methods=["GET"])
 def home():
-    return send_from_directory(
-        os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "frontend"),
-        "index.html",
-    )
+    return send_from_directory(FRONTEND_FOLDER, "index.html")
 
 
 @app.route("/<path:filename>")
 def frontend_files(filename):
-    frontend_folder = os.path.join(
-        os.path.dirname(os.path.abspath(__file__)), "..", "frontend"
-    )
-
-    return send_from_directory(frontend_folder, filename)
+    return send_from_directory(FRONTEND_FOLDER, filename)
 
 
 # =====================================

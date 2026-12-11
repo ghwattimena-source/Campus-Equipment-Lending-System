@@ -20,7 +20,7 @@ const borrowMessage = document.getElementById("borrowMessage");
 async function loadAvailableEquipment() {
     try {
         const response = await fetch(
-            "http://127.0.0.1:5000/api/equipment"
+            `${API_BASE_URL}/api/equipment`
         );
 
         if (!response.ok) {
@@ -107,7 +107,7 @@ document.getElementById("borrowForm").addEventListener("submit", async function 
 
     try {
         const response = await fetch(
-            "http://127.0.0.1:5000/api/borrowings",
+            `${API_BASE_URL}/api/borrowings`,
             {
                 method: "POST",
                 headers: {

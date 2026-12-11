@@ -60,13 +60,13 @@ async function loadDashboardData(user) {
 
     try {
         const requests = [
-            fetch("http://127.0.0.1:5000/api/equipment"),
-            fetch("http://127.0.0.1:5000/api/borrowings")
+            fetch(`${API_BASE_URL}/api/equipment`),
+            fetch(`${API_BASE_URL}/api/borrowings`)
         ];
 
         if (user.role === "admin") {
             requests.push(
-                fetch("http://127.0.0.1:5000/api/users")
+                fetch(`${API_BASE_URL}/api/users`)
             );
         }
 

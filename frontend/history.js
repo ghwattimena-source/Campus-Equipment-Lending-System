@@ -19,7 +19,7 @@ const historyMessage = document.getElementById("historyMessage");
 async function loadBorrowingHistory() {
     try {
         const response = await fetch(
-            "http://127.0.0.1:5000/api/borrowings"
+            `${API_BASE_URL}/api/borrowings`
         );
 
         if (!response.ok) {
@@ -50,7 +50,7 @@ async function loadBorrowingHistory() {
 
         // Mengambil daftar barang untuk mendapatkan nama barang
         const equipmentResponse = await fetch(
-            "http://127.0.0.1:5000/api/equipment"
+            `${API_BASE_URL}/api/equipment`
         );
 
         if (!equipmentResponse.ok) {

@@ -6,6 +6,8 @@ if (!userData) {
     window.location.href = "index.html";
 }
 
+const user = JSON.parse(userData);
+
 const equipmentTable = document.getElementById("equipmentTable");
 const searchInput = document.getElementById("searchInput");
 const inventoryMessage = document.getElementById("inventoryMessage");
@@ -16,7 +18,7 @@ let equipmentList = [];
 async function loadEquipment() {
     try {
         const response = await fetch(
-            "http://127.0.0.1:5000/api/equipment"
+            `${API_BASE_URL}/api/equipment`
         );
 
         if (!response.ok) {
@@ -143,8 +145,6 @@ loadEquipment();
 // ADD EQUIPMENT
 // =====================================
 
-const user = JSON.parse(userData);
-
 const addEquipmentButton =
     document.getElementById("addEquipmentButton");
 
@@ -190,7 +190,7 @@ equipmentForm.addEventListener("submit", async function (event) {
 
     try {
         const response = await fetch(
-            "http://127.0.0.1:5000/api/equipment",
+            `${API_BASE_URL}/api/equipment`,
             {
                 method: "POST",
                 headers: {
@@ -276,7 +276,7 @@ editEquipmentForm.addEventListener("submit", async function (event) {
 
     try {
         const response = await fetch(
-            `http://127.0.0.1:5000/api/equipment/${equipmentId}`,
+            `${API_BASE_URL}/api/equipment/${equipmentId}`,
             {
                 method: "PUT",
                 headers: {
@@ -324,7 +324,7 @@ async function deleteEquipment(equipmentId, equipmentName) {
 
     try {
         const response = await fetch(
-            `http://127.0.0.1:5000/api/equipment/${equipmentId}`,
+            `${API_BASE_URL}/api/equipment/${equipmentId}`,
             {
                 method: "DELETE",
                 headers: {
